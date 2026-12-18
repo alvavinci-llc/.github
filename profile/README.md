@@ -1,17 +1,18 @@
 # alvavinci LLC
 
-**AI agents built into real business workflows — from discovery to production.**
+**We build what AI runs on.**
 
-alvavinci LLC is a technology company in Oita, Japan. We work inside client teams to put AI agents into the work itself: mapping how things actually get done, designing the agent and the systems around it, building with coding agents (Claude Code, Codex), and running it in production. We also run our own businesses with AI agents.
+alvavinci LLC designs and builds AI agents and the operational foundation they run on, connects them to existing systems, and sets up monitoring after launch. We run our own company this way, and offer clients the methods we use ourselves.
 
-- **AI Engineering** — AI agents inside business tools (Slack, Outlook, Zoom, SharePoint, Asana, internal systems), LLM applications over company documents and data, agent-driven operations, and the APIs and AWS / Azure infrastructure behind them
-- **How we work** — fully remote from Japan (JST, UTC+9), async-first in English, meetings available in Japanese
-- **Engagements** — contract and project-based work for clients in Japan and overseas
+- **AI agents** — research, reporting and routine work, connected to email, meetings, chat and task tools. People review the evidence and make the decisions.
+- **Foundation** — business records, procedures and decision material organized so AI can read them, with per-data access control and approval points.
+- **AI-driven development** — development process, environments and CI for teams that work with coding agents.
 
-合同会社alvavinciは、お客様のチームに入り込み、AIエージェントを実際の業務に組み込む技術会社です（大分）。業務の整理から設計・開発・本番運用まで一貫して対応します。国内・海外の案件にフルリモートで対応しています。
+Contracted as project work or ongoing support. Based in Oita, Fukuoka and Tokyo; we work mainly remotely with clients in Japan and overseas.
+
+合同会社alvavinciは、AIエージェントと業務基盤を設計・開発する会社です。リモートを基本に、国内・海外の案件に対応します。
 
 ### Links
 
-- Website: [alvavinci.com](https://alvavinci.com/) · [AI Engineering](https://alvavinci.com/en/ai-engineering.html)
-- Contact: [LinkedIn – Hiroka Ason](https://www.linkedin.com/in/hiroka-ason/) · [LinkedIn – alvavinci](https://www.linkedin.com/company/alvavinci/)
-
+- Website: [alvavinci.com](https://alvavinci.com/) · [English](https://alvavinci.com/en/)
+- LinkedIn: [Hiroka Ason](https://www.linkedin.com/in/hiroka-ason/) · [alvavinci](https://www.linkedin.com/company/alvavinci/)
